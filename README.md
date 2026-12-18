@@ -10,8 +10,6 @@ I'm in the 2027 batch, looking for GenAI / AI Engineer internships at BFSI and t
 
 Most of what I build is for banks, insurers and retailers, and it follows a few habits. Money and policy decisions happen in plain code, not in the prompt. Every answer cites where it came from. Every project ships with an eval set, and the README says what the numbers do and don't prove.
 
-![Oracle OCI AI Foundations](https://img.shields.io/badge/Oracle-OCI%20AI%20Foundations-F80000?logo=oracle&logoColor=white)
-
 ## Projects
 
 | Name | Problem | Stack | Metric |
